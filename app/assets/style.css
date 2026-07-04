@@ -1,0 +1,110 @@
+/* =========================
+   Background
+========================= */
+
+.stApp {
+    background-color: #0B1120;
+    color: white;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+.hero-title {
+    font-size: 52px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    color: #94A3B8;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   Movie Cards
+========================= */
+
+.movie-card {
+    background: #111827;
+    border-radius: 18px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #374151;
+    transition: all 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-5px);
+    border: 1px solid #EF4444;
+}
+
+/* =========================
+   Movie Title
+========================= */
+
+.movie-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* =========================
+   Recommendation Header
+========================= */
+
+.recommendation-header {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   Sidebar
+========================= */
+
+section[data-testid="stSidebar"] {
+    background-color: #111827;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    height: 50px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* =========================
+   Text Input
+========================= */
+
+.stTextInput > div > div > input {
+    border-radius: 10px;
+    height: 50px;
+    font-size: 18px;
+}
+
+/* =========================
+   Metrics
+========================= */
+
+div[data-testid="metric-container"] {
+    background-color: #111827;
+    border: 1px solid #374151;
+    padding: 15px;
+    border-radius: 15px;
+}
